@@ -2,27 +2,27 @@
   <service name="download_url">
     <param name="protocol">https</param>
     <param name="host">awscli.amazonaws.com</param>
-    <param name="path">/awscli-exe-linux-x86_64-2.42.5.zip</param>
+    <param name="path">/awscli-exe-linux-x86_64-2.44.8.zip</param>
   </service>
   <service name="verify_file">
-    <param name="file">_service:download_url:awscli-exe-linux-x86_64-2.42.5.zip</param>
+    <param name="file">_service:download_url:awscli-exe-linux-x86_64-2.44.8.zip</param>
     <param name="verifier">sha256</param>
-    <param name="checksum">7694a5b0bdd31ddccdbe9c103849cfe1a2aa4b4768e803a50ae94610aa970800</param>
+    <param name="checksum">26bcf80dd4a42ea441b4d0e6a993bc517814e4aa2af56d9b943996148cbeae32</param>
   </service>
   <service name="download_url">
     <param name="protocol">https</param>
     <param name="host">awscli.amazonaws.com</param>
-    <param name="path">/awscli-exe-linux-x86_64-2.42.5.zip.sig</param>
+    <param name="path">/awscli-exe-linux-x86_64-2.44.8.zip.sig</param>
   </service>
   <service name="verify_file">
-    <param name="file">_service:download_url:awscli-exe-linux-x86_64-2.42.5.zip.sig</param>
+    <param name="file">_service:download_url:awscli-exe-linux-x86_64-2.44.8.zip.sig</param>
     <param name="verifier">sha256</param>
-    <param name="checksum">3bd88a128303bb6da6693f49493b7a1fccd3b070c34ab3850d8f21c489142097</param>
+    <param name="checksum">5bfa9dea41734cd07d02753e946aeeb9d8974fa7852731ce5a237fe97b7b4a16</param>
   </service>
   <service name="download_url">
     <param name="protocol">https</param>
     <param name="host">raw.githubusercontent.com</param>
-    <param name="path">/aws/aws-cli/2.42.5/LICENSE.txt</param>
+    <param name="path">/aws/aws-cli/2.44.8/LICENSE.txt</param>
   </service>
   <service name="verify_file">
     <param name="file">_service:download_url:LICENSE.txt</param>

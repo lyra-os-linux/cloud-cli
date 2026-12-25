@@ -1,5 +1,5 @@
 Name:           google-cloud-cli
-Version:        594.0.1
+Version:        596.0.2
 Release:        0
 %global debug_package %{nil}
 %global sdkdir %{_prefix}/lib64/google-cloud-sdk

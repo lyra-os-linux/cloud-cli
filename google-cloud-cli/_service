@@ -2,11 +2,11 @@
   <service name="download_url">
     <param name="protocol">https</param>
     <param name="host">dl.google.com</param>
-    <param name="path">/dl/cloudsdk/channels/rapid/downloads/google-cloud-cli-594.0.1-linux-x86_64.tar.gz</param>
+    <param name="path">/dl/cloudsdk/channels/rapid/downloads/google-cloud-cli-596.0.2-linux-x86_64.tar.gz</param>
   </service>
   <service name="verify_file">
-    <param name="file">_service:download_url:google-cloud-cli-594.0.1-linux-x86_64.tar.gz</param>
+    <param name="file">_service:download_url:google-cloud-cli-596.0.2-linux-x86_64.tar.gz</param>
     <param name="verifier">sha256</param>
-    <param name="checksum">8fc798fd0638428551f80277a568112d08afcf9cafd967d1cf39ae0918df2a1d</param>
+    <param name="checksum">afa23b16c3c9fafd20eaab4b538d945584d8d5696adcd4a4183f0cc878ca974b</param>
   </service>
 </services>

@@ -1,4 +1,10 @@
 -------------------------------------------------------------------
+Fri Dec 25 15:00:00 UTC 2026 - Lyra OS Release <rodrigo@lyraos.com.br>
+
+- Update to doctl 2.20.0; release tarball pinned by SHA-256 (matches
+  the upstream checksums file). LICENSE.txt is unchanged.
+
+-------------------------------------------------------------------
 Sat Nov 28 14:38:34 UTC 2026 - Lyra OS Release <rodrigo@lyraos.com.br>
 
 - Update to doctl 2.11.0; release tarball pinned by SHA-256 (matches
